@@ -134,10 +134,10 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 }
             }
         }
-        Spacer(modifier = Modifier.height(height = 10.dp))
+        Spacer(modifier = Modifier.height(height = 100.dp))
         Box(
             modifier = modifier
-                .height(500.dp) // Berdasarkan sumber [25]
+                .height(300.dp) // Berdasarkan sumber [25]
                 .fillMaxWidth()
                 .background(color = Color.DarkGray), // Berdasarkan sumber [26]
             contentAlignment = Alignment.Center // Berdasarkan sumber [27]
