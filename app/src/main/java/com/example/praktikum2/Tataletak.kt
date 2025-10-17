@@ -110,7 +110,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
     Column(modifier = modifier) {
         Box(
             modifier = modifier
-                .height(110.dp)
+                .height(100.dp)
                 .fillMaxWidth()
                 .background(color = Color.Gray),
             contentAlignment = Alignment.Center
