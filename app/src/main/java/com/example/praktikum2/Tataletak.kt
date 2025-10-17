@@ -18,13 +18,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun LatihanSatuColumn(modifier: Modifier) {
+fun TataletakColumn(modifier: Modifier) {
     Column(modifier = modifier.padding(top = 20.dp, start = 20.dp, end = 20.dp)) {
         Text(text = "Komponen1")
         Text(text = "Komponen2")
@@ -34,7 +34,7 @@ fun LatihanSatuColumn(modifier: Modifier) {
 }
 
 @Composable
-fun LatihanSatuRow(modifier: Modifier) {
+fun TataletakRow(modifier: Modifier) {
     Row(
         modifier = modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.SpaceEvenly
@@ -47,35 +47,37 @@ fun LatihanSatuRow(modifier: Modifier) {
 }
 
 @Composable
-fun LatihanSatuBox(modifier: Modifier) {
+fun TataletakBox(modifier: Modifier) {
     Box(
         modifier = modifier
-            .fillMaxWidth()
-            .fillMaxHeight(),
+            .fillMaxHeight()
+            .fillMaxWidth(),
         contentAlignment = Alignment.Center
     ) {
         Text(text = "Box 1")
         Text(text = "Column 1")
         Text(text = "Row 1")
-        Text(text = "Box 2")
-        Text(text = "Column 2")
+        Text(text = "Row 2")
     }
 }
 
 @Composable
-fun LatihanStackColumnRow(modifier: Modifier) {
-    Column() {
-        // Baris1
-        Row(modifier = modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceEvenly) {
+fun TataletakColumnRow(modifier: Modifier) {
+    Column {
+        //Baris1
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceEvenly
+        ) {
             Text(text = "Komponen1Baris1")
             Text(text = "Komponen2Baris1")
             Text(text = "Komponen3Baris1")
         }
-
-        // Baris2
-        Row(modifier = modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceEvenly) {
+        //Baris2
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceEvenly
+        ) {
             Text(text = "Komponen1Baris2")
             Text(text = "Komponen2Baris2")
             Text(text = "Komponen3Baris2")
@@ -84,17 +86,17 @@ fun LatihanStackColumnRow(modifier: Modifier) {
 }
 
 @Composable
-fun LatihanRowColumn(modifier: Modifier) {
-    Row(modifier = modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
-        // Kolom1
-        Column() {
+fun TataletakRowColumn(modifier: Modifier) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceEvenly
+    ) {
+        Column {
             Text(text = "Komponen1Kolom1")
             Text(text = "Komponen2Kolom1")
             Text(text = "Komponen3Kolom1")
         }
-
-        // Kolom2
-        Column() {
+        Column {
             Text(text = "Komponen1Kolom2")
             Text(text = "Komponen2Kolom2")
             Text(text = "Komponen3Kolom2")
@@ -102,3 +104,56 @@ fun LatihanRowColumn(modifier: Modifier) {
     }
 }
 
+@Composable
+fun TataletakBoxColumnRow(modifier: Modifier) {
+    val gambar = painterResource(id = R.drawable.ic_launcher_background) // asumsi nama drawable
+    Column(modifier = modifier) {
+        Box(
+            modifier = modifier
+                .height(110.dp)
+                .fillMaxWidth()
+                .background(color = Color.Yellow),
+            contentAlignment = Alignment.Center
+        ) {
+            Column {
+                Row(
+                    modifier = modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceEvenly
+                ) {
+                    Text(text = "Col1 Row1 Komponen1")
+                    Text(text = "Col1 Row1 Komponen2")
+                    Text(text = "Col1 Row1 Komponen3")
+                }
+                Row(
+                    modifier = modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceEvenly
+                ) {
+                    Text(text = "Col1 Row2 Komponen1")
+                    Text(text = "Col1 Row2 Komponen2")
+                    Text(text = "Col1 Row2 Komponen3")
+                }
+            }
+        }
+        Spacer(modifier = Modifier.height(height = 10.dp))
+        Box(
+            modifier = modifier
+                .height(500.dp) // Berdasarkan sumber [25]
+                .fillMaxWidth()
+                .background(color = Color.Cyan), // Berdasarkan sumber [26]
+            contentAlignment = Alignment.Center // Berdasarkan sumber [27]
+        ) {
+            Image(
+                painter = gambar,
+                contentDescription = null,
+                contentScale = ContentScale.Fit
+            )
+            Text(
+                text = "My Image",
+                fontSize = 50.sp, // Berdasarkan sumber [33]
+                color = Color.Red,
+                fontWeight = FontWeight.Bold, // Berdasarkan sumber [35]
+                fontFamily = FontFamily.Cursive // Berdasarkan sumber [36]
+            )
+        }
+    }
+}
