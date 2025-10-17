@@ -149,7 +149,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
             )
             Text(
                 text = "VALORANT",
-                fontSize = 50.sp, // Berdasarkan sumber [33]
+                fontSize = 30.sp, // Berdasarkan sumber [33]
                 color = Color.White,
                 fontWeight = FontWeight.Bold, // Berdasarkan sumber [35]
                 fontFamily = FontFamily.Serif // Berdasarkan sumber [36]
