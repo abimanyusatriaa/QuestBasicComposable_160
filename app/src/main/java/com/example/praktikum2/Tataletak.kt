@@ -110,7 +110,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
     Column(modifier = modifier) {
         Box(
             modifier = modifier
-                .height(100.dp)
+                .height(70.dp)
                 .fillMaxWidth()
                 .background(color = Color.Gray),
             contentAlignment = Alignment.Center
@@ -120,9 +120,9 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                     modifier = modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly
                 ) {
-                    Text(text = "Col1 Row1 Komponen1")
-                    Text(text = "Col1 Row1 Komponen2")
-                    Text(text = "Col1 Row1 Komponen3")
+                    Text(text = "PPP")
+                    Text(text = "PPP")
+                    Text(text = "PPP")
                 }
                 Row(
                     modifier = modifier.fillMaxWidth(),
