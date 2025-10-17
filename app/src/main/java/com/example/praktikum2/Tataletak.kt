@@ -120,9 +120,9 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                     modifier = modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceEvenly
                 ) {
-                    Text(text = "PPP")
-                    Text(text = "PPP")
-                    Text(text = "PPP")
+                    Text(text = "INI")
+                    Text(text = "HANYA")
+                    Text(text = "CONTOH")
                 }
                 Row(
                     modifier = modifier.fillMaxWidth(),
