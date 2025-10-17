@@ -134,7 +134,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
                 }
             }
         }
-        Spacer(modifier = Modifier.height(height = 100.dp))
+        Spacer(modifier = Modifier.height(height = 150.dp))
         Box(
             modifier = modifier
                 .height(300.dp) // Berdasarkan sumber [25]
