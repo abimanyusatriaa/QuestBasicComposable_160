@@ -112,7 +112,7 @@ fun TataletakBoxColumnRow(modifier: Modifier) {
             modifier = modifier
                 .height(110.dp)
                 .fillMaxWidth()
-                .background(color = Color.Yellow),
+                .background(color = Color.Gray),
             contentAlignment = Alignment.Center
         ) {
             Column {
